@@ -53,16 +53,18 @@
                 <h1 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h1>
             </div>
             <div class="hidden md:flex space-x-8">
-                <a href="Home.html" class="nav-link">Home</a>
-                <a href="features.html" class="nav-link">Features</a>
-                <a href="games.html" class="nav-link">Games</a>
-                <a href="teams.html" class="nav-link">Teams</a>
-                <a href="tournaments.html" class="nav-link">Tournaments</a>
-                <a href="contacts.html" class="nav-link">Contact</a>
+                <a href="Home.html" class="nav-link" aria-label="Home page">Home</a>
+                <a href="features.html" class="nav-link" aria-label="Features">Features</a>
+                <a href="games.html" class="nav-link" aria-label="Games">Games</a>
+                <a href="teams.html" class="nav-link" aria-label="Teams">Teams</a>
+                <a href="tournaments.html" class="nav-link" aria-label="Tournaments">Tournaments</a>
+                <a href="contacts.html" class="nav-link" aria-label="Contact">Contact</a>
+                <a href="events.html" class="nav-link" aria-label="Events">Events</a>
+                
             </div>
             <div class="flex items-center space-x-4">
-                <button class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button>
-                <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button>
+                <a href="login.html" class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</a>
+                <a href="sign_up.html" class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</a>
                 <button class="md:hidden text-xl mobile-menu-button">
                     <i class="fas fa-bars"></i>
                 </button>
@@ -75,15 +77,17 @@
         <button class="mobile-menu-close">
             <i class="fas fa-times"></i>
         </button>
-        <a href="Home.html">Home</a>
-        <a href="features.html">Features</a>
-        <a href="games.html">Games</a>
-        <a href="teams.html">Teams</a>
-        <a href="tournaments.html">Tournaments</a>
-        <a href="contacts.html">Contact</a>
+        <a href="Home.html" aria-label="Home page">Home</a>
+        <a href="features.html" aria-label="Features">Features</a>
+        <a href="games.html" aria-label="Games">Games</a>
+        <a href="teams.html" aria-label="Teams">Teams</a>
+        <a href="tournaments.html" aria-label="Tournaments">Tournaments</a>
+        <a href="contacts.html" aria-label="Contact">Contact</a>
+        <a href="events.html"aria-label="Events">Events</a>
+        
         <div class="mt-8 flex flex-col space-y-4">
-            <button class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button>
-            <button class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button>
+            <a href="login.html" class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</a>
+            <a href="sign_up.html" class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</a>
         </div>
     </div>
 
@@ -98,22 +102,22 @@
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div>
                             <label class="block text-gray-300 mb-2">First Name</label>
-                            <input type="text" class="w-full px-4 py-3 rounded-lg input-field text-white" placeholder="John">
+                            <input type="text" class="w-full px-4 py-3 rounded-lg input-field text-black" placeholder="John">
                         </div>
                         <div>
                             <label class="block text-gray-300 mb-2">Last Name</label>
-                            <input type="text" class="w-full px-4 py-3 rounded-lg input-field text-white" placeholder="Doe">
+                            <input type="text" class="w-full px-4 py-3 rounded-lg input-field text-black" placeholder="Doe">
                         </div>
                     </div>
                     
                     <div>
                         <label class="block text-gray-300 mb-2">Email Address</label>
-                        <input type="email" class="w-full px-4 py-3 rounded-lg input-field text-white" placeholder="your.email@example.com">
+                        <input type="email" class="w-full px-4 py-3 rounded-lg input-field text-black" placeholder="your.email@example.com">
                     </div>
                     
                     <div>
                         <label class="block text-gray-300 mb-2">Subject</label>
-                        <select class="w-full px-4 py-3 rounded-lg input-field text-white select-arrow">
+                        <select class="w-full px-4 py-3 rounded-lg input-field text-black select-arrow">
                             <option>Select a subject</option>
                             <option>General Inquiry</option>
                             <option>Technical Support</option>
@@ -125,7 +129,7 @@
                     
                     <div>
                         <label class="block text-gray-300 mb-2">Message</label>
-                        <textarea class="w-full px-4 py-3 rounded-lg input-field text-white h-40" placeholder="How can we help you?"></textarea>
+                        <textarea class="w-full px-4 py-3 rounded-lg input-field text-black h-40" placeholder="How can we help you?"></textarea>
                     </div>
                     
                     <div class="flex items-center">
@@ -161,19 +165,19 @@
                     <p class="text-gray-400 mt-2">The future of competitive gaming</p>
                 </div>
                 <div class="flex space-x-6">
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300" aria-label="twitter">
                         <i class="fab fa-twitter text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300" aria-label="discord">
                         <i class="fab fa-discord text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300" aria-label="instagram">
                         <i class="fab fa-instagram text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300"aria-label="twitch">
                         <i class="fab fa-twitch text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300" aria-label="youtube">
                         <i class="fab fa-youtube text-xl"></i>
                     </a>
                 </div>
